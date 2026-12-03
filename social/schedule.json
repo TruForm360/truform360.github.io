@@ -1,0 +1,411 @@
+{
+ "updated": "2026-12-03T03:06:51.234Z",
+ "items": [
+  {
+   "id": "2026-11-30-story",
+   "date": "2026-11-30",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-11-30-story.jpg",
+   "text": "Progress, not perfection. One good choice today is enough to start.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-01-story",
+   "date": "2026-12-01",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-01-story.jpg",
+   "text": "Drink a glass of water before your next meal. Small habits add up.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-02-story",
+   "date": "2026-12-02",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-02-story.jpg",
+   "text": "You don't have to start over. Just start again from right here.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-03-story",
+   "date": "2026-12-03",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-03-story.jpg",
+   "text": "Take a 10-minute walk today. Fresh air counts as self-care.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-04-story",
+   "date": "2026-12-04",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-04-story.jpg",
+   "text": "Your body hears everything your mind says. Speak to yourself kindly today.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-05-story",
+   "date": "2026-12-05",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-05-story.jpg",
+   "text": "Plan one meal ahead. A little planning makes the good choice the easy choice.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-06-post",
+   "date": "2026-12-06",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-06-post.jpg",
+   "title": "Take back control. Together.",
+   "caption": "Take back control. Together. 🌿 Tru Form 360 puts your food, water, fasting, weight and habits in one app, with a friendly coach to keep you on track and a community that has your back.\n\nComing to the App Store this December. Official launch January 1, 2027 🎉\n\nLike and share this page to help us grow! 🙏\n\n#TruForm360 #HealthyHabits #NewYearNewYou",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-06-story",
+   "date": "2026-12-06",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-06-story.jpg",
+   "text": "Rest is part of the work. Recharge without guilt this weekend.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-07-story",
+   "date": "2026-12-07",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-07-story.jpg",
+   "text": "New week, fresh start. Pick one habit to focus on and give it your best.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-08-story",
+   "date": "2026-12-08",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-08-story.jpg",
+   "text": "Add a color to your plate today. More plants, more energy.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-09-post",
+   "date": "2026-12-09",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-09-post.jpg",
+   "title": "What's one win from this week?",
+   "caption": "SHARE YOUR WIN 🏆 Big or small, every win counts. What's one healthy thing you did this week? Tell us in the comments and cheer each other on 👏\n\nWe're stronger together.\n\n#TruForm360 #ShareYourWin #StrongerTogether",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-09-story",
+   "date": "2026-12-09",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-09-story.jpg",
+   "text": "Consistency beats intensity. Show up a little every day.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-10-story",
+   "date": "2026-12-10",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-10-story.jpg",
+   "text": "Get some morning light. A few minutes outside helps you wake up and sleep better.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-11-story",
+   "date": "2026-12-11",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-11-story.jpg",
+   "text": "You've made it through 100% of your hard days. Keep going.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-12-story",
+   "date": "2026-12-12",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-12-story.jpg",
+   "text": "Slow down and enjoy your food. Eat without your phone for one meal today.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-13-post",
+   "date": "2026-12-13",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-13-post.jpg",
+   "title": "No perfect days needed",
+   "caption": "Healthy habits shouldn't feel like homework. Tru Form 360 makes logging quick: copy yesterday's meal, scan a barcode or repeat your favorites in a tap.\n\nComing to the App Store this December. Official launch January 1, 2027 🎉\n\nLike and share to help us grow! 🙏\n\n#TruForm360 #HealthyHabits #Wellness",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-13-story",
+   "date": "2026-12-13",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-13-story.jpg",
+   "text": "Celebrate a small win today. You earned it.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-14-story",
+   "date": "2026-12-14",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-14-story.jpg",
+   "text": "Discipline is remembering what you want most. Keep your why in front of you.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-15-story",
+   "date": "2026-12-15",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-15-story.jpg",
+   "text": "Protein at breakfast keeps you full longer. Start the day strong.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-16-post",
+   "date": "2026-12-16",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-16-post.jpg",
+   "title": "Small wins count too",
+   "caption": "SHARE YOUR WIN 🏆 Holiday season is busy, so every good choice is a win. What's yours this week? Drop it in the comments and give someone else a 👏\n\n#TruForm360 #ShareYourWin #StrongerTogether",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-16-story",
+   "date": "2026-12-16",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-16-story.jpg",
+   "text": "Holiday treats are allowed. Enjoy them, then get right back to your rhythm.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-17-story",
+   "date": "2026-12-17",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-17-story.jpg",
+   "text": "Put the screens down an hour before bed. Your sleep will thank you.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-18-story",
+   "date": "2026-12-18",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-18-story.jpg",
+   "text": "A healthy life is built one ordinary day at a time. Today counts.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-19-story",
+   "date": "2026-12-19",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-19-story.jpg",
+   "text": "Move in a way you enjoy. Dance, walk, stretch, play.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-20-post",
+   "date": "2026-12-20",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-20-post.jpg",
+   "title": "Habits that stick",
+   "caption": "Big changes come from small wins, repeated. Track the habits you want to build, the ones you're cutting back on, and watch your streaks grow 🔥\n\nTru Form 360 is coming to the App Store this December. Official launch January 1, 2027.\n\nLike and share to help us grow! 🙏\n\n#TruForm360 #SmallWins #HealthyHabits",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-20-story",
+   "date": "2026-12-20",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-20-story.jpg",
+   "text": "Be proud of how far you've come. Look back, then look ahead.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-21-story",
+   "date": "2026-12-21",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-21-story.jpg",
+   "text": "Shortest day of the year. From here, every day gets a little brighter.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-22-story",
+   "date": "2026-12-22",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-22-story.jpg",
+   "text": "Write down what you eat today. Awareness is the first step to change.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-23-post",
+   "date": "2026-12-23",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-23-post.jpg",
+   "title": "Merry & bright this week? 🎄",
+   "caption": "SHARE YOUR WIN 🏆🎄 You showed up for yourself this week, even with the holiday rush. Tell us one thing you're proud of and cheer on someone else in the comments 👏\n\n#TruForm360 #ShareYourWin #StrongerTogether",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-23-story",
+   "date": "2026-12-23",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-23-story.jpg",
+   "text": "Stay hydrated during the holiday rush. Keep a water bottle close.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-24-story",
+   "date": "2026-12-24",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-24-story.jpg",
+   "text": "Merry Christmas Eve! 🎄 Slow down, soak it in, and enjoy the people you love.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-25-story",
+   "date": "2026-12-25",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-25-story.jpg",
+   "text": "Merry Christmas from Tru Form 360! 🎁 Wishing you joy, peace and a full heart today. Treats are allowed. 😉",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-26-story",
+   "date": "2026-12-26",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-26-story.jpg",
+   "text": "Back to your rhythm, gently. One normal meal, one glass of water, one walk.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-27-post",
+   "date": "2026-12-27",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-27-post.jpg",
+   "title": "Start 2027 strong",
+   "caption": "A new year is almost here 🎉 If your resolution is to feel better, eat better or move more, Tru Form 360 is here to help you keep it, one simple day at a time.\n\nOfficial launch January 1, 2027. Start on day one and you'll get your full 2027 Year in Review next December: your streaks, your top foods and your biggest wins 🏆\n\nLike and share with a friend who wants to start the new year strong! 🙏\n\n#TruForm360 #NewYearsResolution #HealthyHabits",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-27-story",
+   "date": "2026-12-27",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-27-story.jpg",
+   "text": "You don't need a new year to start. But a new year is a great reason.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-28-story",
+   "date": "2026-12-28",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-28-story.jpg",
+   "text": "Pick one goal for 2027. Make it small enough to do every day.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-29-story",
+   "date": "2026-12-29",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-29-story.jpg",
+   "text": "Your future self is built by today's habits. Do one thing they'll thank you for.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-30-post",
+   "date": "2026-12-30",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-30-post.jpg",
+   "title": "Your biggest win of 2026?",
+   "caption": "SHARE YOUR WIN 🏆 Before the new year starts, look back. What's your biggest healthy win of 2026? Share it in the comments, and let's carry that energy into January together 🎉\n\n#TruForm360 #ShareYourWin #StrongerTogether",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-30-story",
+   "date": "2026-12-30",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-30-story.jpg",
+   "text": "Get ready, not perfect. Clear the fridge, plan your first week, set a reminder.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-31-story",
+   "date": "2026-12-31",
+   "kind": "story",
+   "image": "https://truform360.com/social/2026-12-31-story.jpg",
+   "text": "Tonight we celebrate. 🥂 Tomorrow, Tru Form 360 launches. See you at midnight!",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-01-post",
+   "date": "2027-01-01",
+   "kind": "post",
+   "image": "https://truform360.com/social/2027-01-01-post.jpg",
+   "title": "The release party is ON! 🎉",
+   "caption": "HAPPY NEW YEAR, and welcome to launch day! 🎉🥳\n\nTru Form 360 is officially here. Food, fasting, water, weight and habits in one app, with a coach in your corner who checks in and cheers you on. 🌿\n\nThe first 50 people to join Plus yearly get a numbered Founding 50 badge, and everyone who joins in January gets the Founding Member badge. Founding price: $59.99/yr (normally $69.99), locked in for as long as you stay.\n\nStart today and you'll get your full 2027 Year in Review next December. 🏆\n\nThank you for celebrating with us. Tag a friend who's starting fresh with you! 👇\n\n#TruForm360 #LaunchDay #NewYearNewYou #Founding50",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-01-story",
+   "date": "2027-01-01",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-01-story.jpg",
+   "text": "Happy New Year! It’s launch day! 🎉 Tru Form 360 is officially here. Start today and get your full 2027 Year in Review next December.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-02-story",
+   "date": "2027-01-02",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-02-story.jpg",
+   "text": "Day two is where habits begin. Show up again today.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-03-story",
+   "date": "2027-01-03",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-03-story.jpg",
+   "text": "Keep it simple. Log your food, drink your water, move your body.",
+   "approved": true,
+   "posted": null
+  }
+ ],
+ "approved_by": "David, 2026-12-02 9:09pm Chicago"
+}
