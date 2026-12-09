@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:06:51.234Z",
+ "updated": "2026-12-09T11:42:38.922Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -108,6 +108,16 @@
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-09-story.jpg",
    "text": "Consistency beats intensity. Show up a little every day.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-10-post",
+   "date": "2026-12-10",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-10-post.jpg",
+   "title": "Just say what you ate.",
+   "caption": "You talk. Your coach logs your lunch. 🎙️\n\nTell the Tru Form 360 coach \"turkey sandwich and an apple\" and it goes right into your food journal. Not sure about a portion? It asks, and you just tap the answer.\n\nWant to try it before launch? It's free on iPhone through TestFlight: https://testflight.apple.com/join/QkUQ6Ksg\n\nThe coach is part of Tru Form Plus starting January 1 (7-day free trial).\n\n#TruForm360 #FoodJournal #HealthyHabits",
    "approved": true,
    "posted": null
   },
@@ -406,6 +416,5 @@
    "approved": true,
    "posted": null
   }
- ],
- "approved_by": "David, 2026-12-02 9:09pm Chicago"
+ ]
 }
