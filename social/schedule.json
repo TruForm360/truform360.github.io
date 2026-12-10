@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:42:38.922Z",
+ "updated": "2026-12-10T11:43:18.399Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -127,6 +127,16 @@
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-10-story.jpg",
    "text": "Get some morning light. A few minutes outside helps you wake up and sleep better.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-11-post",
+   "date": "2026-12-11",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-11-post.jpg",
+   "title": "Your whole day at a glance.",
+   "caption": "Open the app and see your whole day in three rings. 🟢🟠🔵\n\nGreen is calories, orange is protein, blue is water. Just finished a bottle of water? One tap adds 16 oz. No digging through menus.\n\nFood, water, fasting and habit tracking are free, with no ads.\n\nTry it free on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\n#TruForm360 #HealthyHabits #DrinkYourWater",
    "approved": true,
    "posted": null
   },
