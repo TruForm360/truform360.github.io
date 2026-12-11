@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:43:18.399Z",
+ "updated": "2026-12-11T11:42:22.776Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -146,6 +146,16 @@
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-11-story.jpg",
    "text": "You've made it through 100% of your hard days. Keep going.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-12-post",
+   "date": "2026-12-12",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-12-post.jpg",
+   "title": "Tap start. Live your day.",
+   "caption": "Fasting doesn't need a spreadsheet. ⏱️\n\nTap Start in Tru Form 360 and get on with your Saturday. The timer counts for you, shows when your eating window opens, and keeps your streak going.\n\nLike eating with the sun? Pick your city and daylight eating shows when your window lines up with sunrise and sunset. 🌅\n\nThe fasting timer is free, with no ads. Try it on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\n#TruForm360 #IntermittentFasting #HealthyHabits",
    "approved": true,
    "posted": null
   },
