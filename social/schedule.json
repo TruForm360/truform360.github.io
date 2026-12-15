@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:42:22.776Z",
+ "updated": "2026-12-15T11:44:41.193Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -225,6 +225,16 @@
    "posted": null
   },
   {
+   "id": "2026-12-17-post",
+   "date": "2026-12-17",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-17-post.jpg",
+   "title": "\"What's for dinner?\" Handled.",
+   "caption": "The hardest question of the day: \"What's for dinner?\" 😅\n\nPick 3, 5 or 7 days and Tru Form 360 builds a meal plan around your own targets. Tell it what you like, what you avoid and how many people you're feeding. Then take the shopping list to the store and tick things off as you go.\n\nTry it free on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\nMeal plans are part of Tru Form Plus starting January 1 (7-day free trial).\n\nWhat's the one dinner your house never gets tired of? 👇\n\n#TruForm360 #MealPlanning #WhatsForDinner",
+   "approved": true,
+   "posted": null
+  },
+  {
    "id": "2026-12-17-story",
    "date": "2026-12-17",
    "kind": "story",
@@ -234,11 +244,31 @@
    "posted": null
   },
   {
+   "id": "2026-12-18-post",
+   "date": "2026-12-18",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-18-post.jpg",
+   "title": "How much of today was real food?",
+   "caption": "Calories only tell part of the story. 🥦\n\nNatural State looks at the food you already logged and shows how much of it was whole food, how much fiber you got and how many different plants you ate this week. The goal is 30. Herbs, beans and nuts count too.\n\nIt's free, with no ads. Try it on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\nQuick count: how many different plants have you eaten today? 👇\n\n#TruForm360 #WholeFoods #EatMorePlants",
+   "approved": true,
+   "posted": null
+  },
+  {
    "id": "2026-12-18-story",
    "date": "2026-12-18",
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-18-story.jpg",
    "text": "A healthy life is built one ordinary day at a time. Today counts.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-19-post",
+   "date": "2026-12-19",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-19-post.jpg",
+   "title": "Which food logger are you?",
+   "caption": "Be honest. A, B, C or D? 😂\n\nWhichever one you are, we tried to make it easy. Scan a barcode, copy yesterday's breakfast or repeat your last meal, and you're done in seconds.\n\nDrop your letter in the comments and tag a friend who is definitely a D. 🍟\n\nTry the app free on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\n#TruForm360 #FoodJournal #Relatable",
    "approved": true,
    "posted": null
   },
@@ -433,6 +463,24 @@
    "kind": "story",
    "image": "https://truform360.com/social/2027-01-03-story.jpg",
    "text": "Keep it simple. Log your food, drink your water, move your body.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-04-story",
+   "date": "2027-01-04",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-04-story.jpg",
+   "text": "First Monday of the year. Pick one habit. Do it today. That's a great start.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-05-story",
+   "date": "2027-01-05",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-05-story.jpg",
+   "text": "Keep your why in front of you. Write it down somewhere you'll see it tomorrow morning.",
    "approved": true,
    "posted": null
   }
