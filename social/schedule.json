@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:44:41.193Z",
+ "updated": "2026-12-16T11:43:56.460Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -301,11 +301,31 @@
    "posted": null
   },
   {
+   "id": "2026-12-21-post",
+   "date": "2026-12-21",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-21-post.jpg",
+   "title": "Grab the first thing you see. Scan it.",
+   "caption": "Pantry challenge! 📷\n\nWalk to your kitchen, grab the first package you see and scan it. Tru Form 360 gives it a food score out of 10 and shows you how it got there: nutrition, ingredients and processing.\n\nNo judging. We all have that one shelf. 🍪\n\nIt's free, with no ads. Try it on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\nWhat did you grab, and what did it score? 👇\n\n#TruForm360 #PantryChallenge #ReadTheLabel",
+   "approved": true,
+   "posted": null
+  },
+  {
    "id": "2026-12-21-story",
    "date": "2026-12-21",
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-21-story.jpg",
    "text": "Shortest day of the year. From here, every day gets a little brighter.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-22-post",
+   "date": "2026-12-22",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-22-post.jpg",
+   "title": "Free means free.",
+   "caption": "10 days until launch day! 🎉\n\nHere's what you get in Tru Form 360 without paying a cent: the food log, barcode scan, fasting timer, water, weight and habit tracking. No ads popping up over your lunch.\n\nPlus is there if you want a coach too. It's $14.99 a month or $69.99 a year starting January 1, with a 7-day free trial.\n\nWant a head start? Try it on iPhone now: https://testflight.apple.com/join/QkUQ6Ksg\n\nWhat's the first habit you want to track in 2027? 👇\n\n#TruForm360 #HealthyHabits #NewYearNewYou",
    "approved": true,
    "posted": null
   },
@@ -334,6 +354,16 @@
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-23-story.jpg",
    "text": "Stay hydrated during the holiday rush. Keep a water bottle close.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-24-post",
+   "date": "2026-12-24",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-24-post.jpg",
+   "title": "Pick one. You can't have both. 🎄",
+   "caption": "Very serious Christmas Eve debate. 🎄 You only get one from each line.\n\n🥧 Pie or cookies?\n🥔 Mashed potatoes or stuffing?\n☕ Cocoa or eggnog?\n😴 Nap or second plate?\n\nTell us your four below, then go enjoy your people. Merry Christmas Eve from all of us at Tru Form 360! ❤️\n\n#TruForm360 #ChristmasEve #HolidayFood",
    "approved": true,
    "posted": null
   },
@@ -481,6 +511,24 @@
    "kind": "story",
    "image": "https://truform360.com/social/2027-01-05-story.jpg",
    "text": "Keep your why in front of you. Write it down somewhere you'll see it tomorrow morning.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-06-story",
+   "date": "2027-01-06",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-06-story.jpg",
+   "text": "You don't have to feel ready. Start with the easy part. The rest gets easier.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-07-story",
+   "date": "2027-01-07",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-07-story.jpg",
+   "text": "One week in. Keep going. Missed a day? Today is a fine day to pick it back up.",
    "approved": true,
    "posted": null
   }
