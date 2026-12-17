@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:43:56.460Z",
+ "updated": "2026-12-17T11:44:14.582Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -268,7 +268,7 @@
    "kind": "post",
    "image": "https://truform360.com/social/2026-12-19-post.jpg",
    "title": "Which food logger are you?",
-   "caption": "Be honest. A, B, C or D? 😂\n\nWhichever one you are, we tried to make it easy. Scan a barcode, copy yesterday's breakfast or repeat your last meal, and you're done in seconds.\n\nDrop your letter in the comments and tag a friend who is definitely a D. 🍟\n\nTry the app free on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\n#TruForm360 #FoodJournal #Relatable",
+   "caption": "Be honest. A, B, C or D? 😂\n\nWhichever one you are, we tried to make it easy. Scan a barcode, copy yesterday's breakfast or pick a favorite from your history, and you're done in seconds.\n\nDrop your letter in the comments and tag a friend who is definitely a D. 🍟\n\nTry the app free on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\n#TruForm360 #FoodJournal #Relatable",
    "approved": true,
    "posted": null
   },
@@ -287,7 +287,7 @@
    "kind": "post",
    "image": "https://truform360.com/social/2026-12-20-post.jpg",
    "title": "Habits that stick",
-   "caption": "Big changes come from small wins, repeated. Track the habits you want to build, the ones you're cutting back on, and watch your streaks grow 🔥\n\nTru Form 360 is coming to the App Store this December. Official launch January 1, 2027.\n\nLike and share to help us grow! 🙏\n\n#TruForm360 #SmallWins #HealthyHabits",
+   "caption": "Big changes come from small wins, repeated. Track the habits you want to build, the ones you're cutting back on, and watch your streaks grow 🔥\n\nTru Form 360 officially launches January 1, 2027.\n\nLike and share to help us grow! 🙏\n\n#TruForm360 #SmallWins #HealthyHabits",
    "approved": true,
    "posted": null
   },
@@ -377,11 +377,31 @@
    "posted": null
   },
   {
+   "id": "2026-12-25-post",
+   "date": "2026-12-25",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-25-post.jpg",
+   "title": "Today's only goal: enjoy it. 🎁",
+   "caption": "Merry Christmas from all of us at Tru Form 360! 🎄\n\nNo tips today. No tracking pressure. Eat the pie, take the nap and hug your people.\n\nWhat's the one dish that has to be on your table every Christmas? 👇\n\n#TruForm360 #MerryChristmas #HolidayTable",
+   "approved": true,
+   "posted": null
+  },
+  {
    "id": "2026-12-25-story",
    "date": "2026-12-25",
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-25-story.jpg",
    "text": "Merry Christmas from Tru Form 360! 🎁 Wishing you joy, peace and a full heart today. Treats are allowed. 😉",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-26-post",
+   "date": "2026-12-26",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-26-post.jpg",
+   "title": "Leftovers again? One tap.",
+   "caption": "Nobody is cooking today. 😂\n\nIf lunch is the same plate as yesterday, open that meal in Tru Form 360 and tap \"Copy yesterday.\" The whole thing lands in your journal. Ate a little less of something? Tap Edit and fix it.\n\nFood logging is free, with no ads. Try it on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\nHow many days can you eat leftovers before you give up? 👇\n\n#TruForm360 #Leftovers #FoodJournal",
    "approved": true,
    "posted": null
   },
@@ -414,11 +434,31 @@
    "posted": null
   },
   {
+   "id": "2026-12-28-post",
+   "date": "2026-12-28",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-28-post.jpg",
+   "title": "Pick ONE habit for 2027.",
+   "caption": "Not ten. One. 🙌\n\nLong resolution lists are usually gone by February. Pick one habit, mark it each day in the Tru Form 360 Habit Tracker and watch your streak grow. You can add your own habits too, both the ones you're building and the ones you're cutting back on.\n\nIt's free, with no ads. Get a head start on iPhone: https://testflight.apple.com/join/QkUQ6Ksg\n\nWhich one are you picking? Tell us below and we'll cheer you on 👇\n\n#TruForm360 #NewYearsResolution #HealthyHabits",
+   "approved": true,
+   "posted": null
+  },
+  {
    "id": "2026-12-28-story",
    "date": "2026-12-28",
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-28-story.jpg",
    "text": "Pick one goal for 2027. Make it small enough to do every day.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-29-post",
+   "date": "2026-12-29",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-29-post.jpg",
+   "title": "Grandma never wrote down the calories.",
+   "caption": "She wrote \"a pinch\" and \"bake until done.\" 😂\n\nTake a photo of the recipe card, a cookbook page or a screenshot. Tru Form 360 reads it, fills in the ingredients and estimates the calories and macros per serving. You check it, save it and log it any time.\n\nTry it free on iPhone before launch: https://testflight.apple.com/join/QkUQ6Ksg\n\nRecipe from a photo is part of Tru Form Plus starting January 1 (7-day free trial). You can always type recipes in for free.\n\nWhat's the family recipe you'd never give up? 👇\n\n#TruForm360 #FamilyRecipe #HomeCooking",
    "approved": true,
    "posted": null
   },
@@ -447,6 +487,16 @@
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-30-story.jpg",
    "text": "Get ready, not perfect. Clear the fridge, plan your first week, set a reminder.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2026-12-31-post",
+   "date": "2026-12-31",
+   "kind": "post",
+   "image": "https://truform360.com/social/2026-12-31-post.jpg",
+   "title": "In 2027, I will ______.",
+   "caption": "Finish the sentence: In 2027, I will ______. 🥂\n\nSay it out loud, or better yet, put it in the comments so we can ask you about it in March. 😄\n\nThank you for being here this year, for every like, share and bit of feedback. Happy New Year's Eve from all of us at Tru Form 360!\n\n#TruForm360 #NewYearsEve #HealthyHabits",
    "approved": true,
    "posted": null
   },
@@ -529,6 +579,33 @@
    "kind": "story",
    "image": "https://truform360.com/social/2027-01-07-story.jpg",
    "text": "One week in. Keep going. Missed a day? Today is a fine day to pick it back up.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-08-story",
+   "date": "2027-01-08",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-08-story.jpg",
+   "text": "It's Friday. Plan one good meal. The rest of the weekend can take care of itself.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-09-story",
+   "date": "2027-01-09",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-09-story.jpg",
+   "text": "Saturday is a good day for a walk. Bring a friend, a dog or a podcast.",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-10-story",
+   "date": "2027-01-10",
+   "kind": "story",
+   "image": "https://truform360.com/social/2027-01-10-story.jpg",
+   "text": "Ten minutes today helps all week. Wash the fruit, fill the water bottles, pick a few dinners.",
    "approved": true,
    "posted": null
   }
