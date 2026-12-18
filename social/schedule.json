@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:51:35.656Z",
+ "updated": "2026-12-18T15:03:24.555Z",
  "items": [
   {
    "id": "2026-11-30-story",
@@ -506,7 +506,7 @@
    "kind": "story",
    "image": "https://truform360.com/social/2026-12-31-story.jpg",
    "text": "Tonight we celebrate. 🥂 Tomorrow is our official launch day. See you at midnight!",
-   "approved": false,
+   "approved": true,
    "posted": null
   },
   {
@@ -520,12 +520,45 @@
    "posted": null
   },
   {
+   "id": "2027-01-01-post-1100",
+   "date": "2027-01-01",
+   "after": "11:00",
+   "kind": "post",
+   "image": "https://truform360.com/social/2027-01-01-post-1100.jpg",
+   "title": "Your 2027 story starts today.",
+   "caption": "Picture next December. 🎬\n\nYou open Tru Form 360 and there it is: your 2027 Year in Review. Your longest streak. The foods you ate on repeat. The wins you forgot you had.\n\nTo get the FULL year, you start on day one. That's today.\n\nEasy start: download the app, log one meal or one glass of water, and January 1 is on your board. Food, water, fasting, weight and habit tracking are free, with no ads.\n\nStart your year: https://apps.apple.com/us/app/tru-form-360/id6828620782\n(On Instagram? Search \"Tru Form 360\" in the App Store.)\n\nWhat do you hope your 2027 recap says? 👇\n\n#TruForm360 #DayOne #YearInReview #NewYearNewYou",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-01-post-1600",
+   "date": "2027-01-01",
+   "after": "16:00",
+   "kind": "post",
+   "image": "https://truform360.com/social/2027-01-01-post-1600.jpg",
+   "title": "50 badges. Numbered 1 to 50.",
+   "caption": "There will only ever be 50 of these. 🏅\n\nThe first 50 people to join Tru Form Plus yearly at the Founding price get a Founding 50 badge with their own number on it. #1 is #1 forever.\n\nThe Founding price is $59.99 a year (normally $69.99), and it stays yours for as long as you stay subscribed. January only. Everyone who joins at that price this month gets the Founding Member badge.\n\nPlus gets you the AI coach, meal plans and recipes from a photo. Want to try it first? The regular plans start with a 7-day free trial. And everyday tracking is free either way.\n\nIn the app: More, then Tru Form Plus.\nhttps://apps.apple.com/us/app/tru-form-360/id6828620782\n\nWhat number are you hoping for?\n\n#TruForm360 #Founding50 #LaunchDay",
+   "approved": true,
+   "posted": null
+  },
+  {
+   "id": "2027-01-01-post-1930",
+   "date": "2027-01-01",
+   "after": "19:30",
+   "kind": "post",
+   "image": "https://truform360.com/social/2027-01-01-post-1930.jpg",
+   "title": "You still have tonight.",
+   "caption": "Slept in? Ate the leftover pie? Same. 😂\n\nIt's still January 1, so it's still day one. Log your dinner. Drink a glass of water. Tap start on an overnight fast and let it run while you sleep.\n\nAny one of those counts, and your 2027 Year in Review starts with today on it.\n\nFree to download, no ads: https://apps.apple.com/us/app/tru-form-360/id6828620782\n\nThank you for spending launch day with us. We're a small family business, and every one of you matters to us. 💚\n\nHow did your day one go? 👇\n\n#TruForm360 #DayOne #LaunchDay",
+   "approved": true,
+   "posted": null
+  },
+  {
    "id": "2027-01-01-story",
    "date": "2027-01-01",
    "kind": "story",
    "image": "https://truform360.com/social/2027-01-01-story.jpg",
    "text": "Happy New Year! It’s launch day! 🎉 Tru Form 360 is officially open. Start today and get your full 2027 Year in Review next December.",
-   "approved": false,
+   "approved": true,
    "posted": null
   },
   {
